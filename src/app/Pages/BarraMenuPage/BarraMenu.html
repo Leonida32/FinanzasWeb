@@ -1,0 +1,19 @@
+<div class="techo-toolbar"> 
+
+    <mat-toolbar class="Toolbar">
+        <button mat-icon-button class="example-icon" aria-label="Example icon-button with menu icon"
+        [mat-menu-trigger-for]="menu">
+            <mat-icon>menu</mat-icon> 
+    </button>
+    <mat-menu #menu>
+        <button mat-menu-item>Inicio</button>
+        <button mat-menu-item>Iniciar Sesion</button>
+        <button mat-menu-item>Registrarse</button>
+    </mat-menu>
+    <span>{{Titulo}}</span>
+    <span class="example-spacer"></span>
+    <mat-icon aria-hidden="false" fontIcon="account_balance">account_balance</mat-icon>
+</mat-toolbar>
+
+</div>
+   

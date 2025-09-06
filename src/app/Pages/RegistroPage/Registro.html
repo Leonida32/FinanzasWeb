@@ -1,0 +1,63 @@
+<div class="Register">
+
+    <form>
+        <h3>Registrarse</h3>
+        <div class="Registerinput">
+            <mat-form-field>
+                <mat-label>Nombre</mat-label>
+                <input matInput type="text" name="Nombre" [(ngModel)]="Clientes.Nombre">
+            </mat-form-field>
+        </div>
+        <div class="Registerinput">
+            <mat-form-field>
+                <mat-label>Apellido</mat-label>
+                <input matInput type="text" name="Apellido" [(ngModel)]="Clientes.Apellido">
+            </mat-form-field>
+        </div>
+        <div class="Registerinput">
+            <mat-form-field>
+                <mat-label>Email</mat-label>
+                <input matInput type="email" placeholder="paw@example.com" type="email" [(ngModel)]="Clientes.Email"
+                    name="Email">
+            </mat-form-field>
+        </div>
+        <div class="Registerinput">
+            <mat-form-field>
+                <mat-label>Telefono</mat-label>
+                <input matInput type="tel" [(ngModel)]="Clientes.Telefono" placeholder="888-777-9875" name="Telefono">
+            </mat-form-field>
+        </div>
+        <div class="Registerinput">
+            <mat-form-field>
+                <mat-label>username</mat-label>
+                <input matInput type="text" name="User" [(ngModel)]="Clientes.Usuario.User">
+            </mat-form-field>
+        </div>
+        <div class="Registerinput">
+            <mat-form-field>
+                <mat-label>Contrasena</mat-label>
+                <input matInput [type]="hide() ? 'password' : 'text'" name="Password">
+                <button mat-icon-button matSuffix (click)='clickEvent($event)' type="button"
+                    [attr.aria-label]="'Hide password'" [attr.aria-pressed]="hide()">
+                    <mat-icon>{{hide() ? 'visibility_off' : 'visibility' }}</mat-icon>
+                </button>
+            </mat-form-field>
+        </div>
+        <div class="Registerinput">
+            <mat-form-field>
+                <mat-label>Confirmar contrasena</mat-label>
+                <input matInput [type]="hide2() ? 'password' : 'text'" name="Password">
+                <button mat-icon-button matSuffix (click)='clickEvent2($event)' type="button"
+                    [attr.aria-label]="'Hide password'" [attr.aria-pressed]="hide2()">
+                    <mat-icon>{{hide2() ? 'visibility_off' : 'visibility' }}</mat-icon>
+                </button>
+            </mat-form-field>
+        </div>
+        <button mat-button type="submit">Enviar<mat-icon>send</mat-icon></button>
+
+
+
+
+
+    </form>
+</div>

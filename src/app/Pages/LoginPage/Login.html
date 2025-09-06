@@ -1,0 +1,30 @@
+<div class="Login">
+
+
+
+
+    <form (ngSubmit)="login()">
+        <h3>Iniciar sesion</h3>
+        <div class="Logininput">
+            <mat-form-field>
+                <mat-label>username</mat-label>
+                <input matInput type="text" [(ngModel)]="user.User" name="User">
+            </mat-form-field>
+        </div>
+        <div class="Logininput">
+
+            <mat-form-field>
+                <mat-label>password</mat-label>
+                <input matInput [type]="hide() ? 'password' : 'text'" [(ngModel)]="user.Password" name="Password">
+                <button mat-icon-button matSuffix (click)='clickEvent($event)' type="button" [attr.aria-label]="'Hide password'"
+                    [attr.aria-pressed]="hide()">
+                    <mat-icon>{{hide() ? 'visibility_off' : 'visibility' }}</mat-icon>
+                </button>
+            </mat-form-field>
+        </div>
+
+        <button mat-button type="submit">Enviar<mat-icon>send</mat-icon></button>
+
+    </form>
+
+</div>
